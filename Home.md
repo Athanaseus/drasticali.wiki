@@ -7,7 +7,7 @@ Drastic provides an interface to such tools, allowing users to perform reduction
 Drastic comprise three jupyter-notebooks that users can interact with:\
 drastic-add.ipynb - **Add**/**Remove** (or Run) a particular task (such as wclean)\
 drastic-edit.ipynb - **Edit** (or Run) a particular task\
-drastic-run.ipynb - **Run** all (or particular) tasks
+drastic-run.ipynb - **Run** all (or particular) task(s)
 
 Note: A \<recipe\>.json file is generate or else for edit/run an existing one is used.\
 i.e. You can add/remove/edit to a specific recipe file.
