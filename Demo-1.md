@@ -21,7 +21,7 @@ After the notbook server is started, open drastic-add.ipynb to begin running tas
 
 ![Screenshot from 2019-06-13 13-35-15](https://user-images.githubusercontent.com/16665629/59429971-47024580-8de1-11e9-9efe-cfd0d6ccc943.png)
 
-6. Once you are satisfied with the parameter values, click on **Add** to add the task to the recipe file (Note you can also provide the number of the task representing the order of execution, otherwise it will be appended at the end of what already exist in the pipeline. The rest will be adjested accordingly). Furthermore if at this point you are satisfied with all the tasks added click **run-all**, otherwise repeat 1 - 6:
+6. Once you are satisfied with the parameter values, click on **Add** to add the task to the recipe file (Note you can also provide the number of the task representing the order of execution, otherwise it will be appended at the end of what already exist in the pipeline. The rest will be adjested accordingly). Furthermore if at this point you are satisfied with all the tasks added click **run-all**, otherwise repeat 3 - 6:
 
 ![Screenshot from 2019-06-13 13-35-35](https://user-images.githubusercontent.com/16665629/59429974-49649f80-8de1-11e9-98ea-2dd760e5ca50.png)
 
@@ -29,4 +29,4 @@ After the notbook server is started, open drastic-add.ipynb to begin running tas
 
 ![Screenshot from 2019-06-13 13-36-35](https://user-images.githubusercontent.com/16665629/59429980-4cf82680-8de1-11e9-8a87-d669702375f8.png)
 
-### Note: All products will be in directory **output** 
+### Note: All products will be in directory **output**.
