@@ -9,9 +9,9 @@ drastic-add.ipynb - **Add**/**Remove** (or Run) a particular task (such as wclea
 drastic-edit.ipynb - **Edit** (or Run) a particular task\
 drastic-run.ipynb - **Run** all (or particular) task(s)
 
-Note: A \<recipe\>.json file is generate or else for edit/run an existing one is used.\
+Note: A \<recipe\>.json file is generated or else for edit/run an existing one is used.\
 i.e. You can add/remove/edit to a specific recipe file.
-This is represents the pipeline (or all ran tasks) information, and it is this file that can be shared to another drastic user for reproducibility of results
+This represents the pipeline (or all ran tasks) information, and it is this file that can be shared to another drastic user for reproducibility of results
 
 Running jupyter-notebook servers (ensure that you run it in a screen session):\
 $ cd Drastic/drastic\
