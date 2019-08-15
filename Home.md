@@ -16,7 +16,7 @@ This is represents the pipeline (or all ran tasks) information, and it is this f
 Running jupyter-notebook servers (ensure that you run it in a screen session):\
 $ cd Drastic/drastic\
 $ jupyter-nbextension enable widgetsnbextension --py --sys-prefix\
-$ screen -S drastic-server -dm jupyter-notebook --port 8885 --no-browser
+$ screen -S drastic-server -dm jupyter-notebook --port 8888 --no-browser
 
 If running on a remote machine, forward the port as follows:\
-$ ssh -L 8885:localhost:8885 \<username\>@\<remote-machine\>
+$ ssh -L 8888:localhost:8888 \<username\>@\<remote-machine\>
