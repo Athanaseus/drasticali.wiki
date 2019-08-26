@@ -15,7 +15,7 @@ This represents the pipeline (or all ran tasks) information, and it is this file
 
 Generating and running jupyter-notebook server (ensure that you run it in a screen session):\
 $ drasticali -gd\
-$ screen -S drasticali-server -dm drasticali run --port 8888
+$ drasticali run --port 8888 --screen
 
 If running on a remote machine, forward the port as follows:\
 $ ssh -L 8888:localhost:8888 \<username\>@\<remote-machine\>
