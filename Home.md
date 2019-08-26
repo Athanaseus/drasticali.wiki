@@ -14,7 +14,7 @@ i.e. You can add/remove/edit to a specific recipe file.
 This represents the pipeline (or all ran tasks) information, and it is this file that can be shared to another drasticali user for reproducibility of results
 
 Generating and running jupyter-notebook server (ensure that you run it in a screen session):\
-$ drasticali -gd
+$ drasticali -gd\
 $ screen -S drasticali-server -dm drasticali run --port 8888
 
 If running on a remote machine, forward the port as follows:\
