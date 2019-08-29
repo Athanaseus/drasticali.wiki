@@ -1,13 +1,13 @@
 ## Creating a recipe file and adding/removing new tasks.
 
-After the notbook server is started, open drastic-add.ipynb to begin running task (or building pipeline).
-1. **Execute** the firts two cell, and you will end up with the following results:
+After the notebook server is started, open drastic-add.ipynb to begin running task (or building pipeline).
+1. **Execute** the first two cells, and you will end up with the following results: Then select your container technology of interest.
 
-![Screenshot from 2019-06-13 13-34-01](https://user-images.githubusercontent.com/16665629/59429952-38b42980-8de1-11e9-894b-5b1e6cfdd985.png)
+![Screenshot from 2019-08-29 10-33-45](https://user-images.githubusercontent.com/16665629/63924630-df0ae500-ca48-11e9-9883-8334333b81f1.png)
 
-2. Click **configure** to set up framework. Then type in the name of the recipe file where all the tasks will be added:
+2. Click **configure** to set up the framework. Then type in the name of the recipe file where all the tasks will be added:
 
-![Screenshot from 2019-08-29 10-29-09](https://user-images.githubusercontent.com/16665629/63924195-22b11f00-ca48-11e9-8d9a-2d33577d6e62.png)
+![Screenshot1](https://user-images.githubusercontent.com/16665629/63924658-ecc06a80-ca48-11e9-8b80-6cfc2f60ed18.png)
 
 3. Click **load** to load all available tasks (a.k.a cabs):
 
