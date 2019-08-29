@@ -7,7 +7,7 @@ After the notbook server is started, open drastic-add.ipynb to begin running tas
 
 2. Click **configure** to set up framework. Then type in the name of the recipe file where all the tasks will be added:
 
-![Screenshot from 2019-06-13 13-34-22](https://user-images.githubusercontent.com/16665629/59429956-3ce04700-8de1-11e9-88e1-25a915029f21.png)
+![Screenshot from 2019-08-29 10-29-09](https://user-images.githubusercontent.com/16665629/63924195-22b11f00-ca48-11e9-8d9a-2d33577d6e62.png)
 
 3. Click **load** to load all available tasks (a.k.a cabs):
 
