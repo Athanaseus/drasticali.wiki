@@ -1,6 +1,6 @@
 # Drasticali Tutorial
 
-**DRASTICALI** is Diverse Radio Astronomy Software Tools for Imaging and Calibration. It is collection of legacy and novel radio synthesis tools for imaging and calibration based on stimela. [Stimela](https://github.com/SpheMakh/Stimela) is a platform-independent radio interferometry scripting framework based on [Docker](https://www.docker.com/) and [Python](https://www.python.org/). In this framework, radio interferometry related tasks such as data synthesis, calibration, imaging and data quality assessment are executed in containers.
+**DRASTICALI** is Diverse Radio Astronomy Software Tools for Imaging and Calibration. It is collection of legacy and novel radio synthesis tools for imaging and calibration based on Stimela. [Stimela](https://github.com/SpheMakh/Stimela) is a platform-independent radio interferometry scripting framework based on [Docker](https://www.docker.com/) and [Python](https://www.python.org/). In this framework, radio interferometry related tasks such as data synthesis, calibration, imaging and data quality assessment are executed in containers.
 
 Drasticali provides an interface to such tools, allowing users to perform reduction task on the fly and produce pipelines without any programming experience.
 
